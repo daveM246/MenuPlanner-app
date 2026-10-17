@@ -9,6 +9,17 @@ for each day -- colour-coded against the minimums and maximums you set.
 This repo exists only to publish the installer. The app's source code is
 maintained privately elsewhere.
 
+## Disclaimer
+
+Menu Planner is a general-purpose tool for tracking nutrient values,
+building recipes, and planning meals -- it does not provide medical or
+dietary advice. Any ingredients, recipes, menus, and nutrient or daily
+limits included in the sample database this app ships with, or that you
+enter yourself, are provided purely as examples of how to use the app, not
+as recommendations for what to eat or how much of anything is safe or
+appropriate for you. Always consult a qualified health professional for
+dietary advice specific to your own circumstances.
+
 ## Download
 
 Grab the latest `MenuPlanner-Setup.exe` from the
