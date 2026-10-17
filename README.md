@@ -57,4 +57,7 @@ once a week) and shows a notice with a link here if one's available -- it
 never downloads or installs anything on its own. You can also check
 manually any time via **Help → Check for Updates...** inside the app.
 
+---
 
+Made by [daveM246](https://github.com/daveM246). Found a bug or have a
+suggestion? [Open an issue](https://github.com/daveM246/MenuPlanner-app/issues).
