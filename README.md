@@ -30,7 +30,7 @@ Grab the latest `MenuPlanner-Setup.exe` from the
   first time you run it, since the installer isn't code-signed. Click
   **More info → Run anyway** to continue.
 - The app comes with a small sample database (a few ingredients, recipes,
-  and a sample week's menu) so there's something to look at right away --
+  and a sample day's menu) so there's something to look at right away --
   replace it with your own data whenever you're ready.
 
 ## Features
